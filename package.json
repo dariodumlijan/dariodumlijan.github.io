@@ -12,10 +12,10 @@
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/sitemap": "^3.7.3",
-    "astro": "^7.4.8",
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13",
     "astro-icon": "^1.2.0",
-    "sass": "^1.108.1",
+    "sass": "^1.108.2",
     "typescript": "^6.0.3"
   },
   "devDependencies": {}
